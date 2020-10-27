@@ -40,3 +40,29 @@ This snippet of code below shows how to parse 3D structural data.
                     modification.standardResidueName(),
                     modification.comment()));
 ```
+
+The result:
+
+```
+PDB id: 1EHZ
+Title: THE CRYSTAL STRUCTURE OF YEAST PHENYLALANINE TRNA AT 1.93 A RESOLUTION
+Classification: RNA
+Deposition date: 2000-02-23
+Solved with: X-RAY DIFFRACTION
+Resolution: 1.93
+Modified residues:
+  A.10 2MG ~ G -> 2N-METHYLGUANOSINE-5'-MONOPHOSPHATE      
+  A.16 H2U ~ U -> 5,6-DIHYDROURIDINE-5'-MONOPHOSPHATE      
+  A.17 H2U ~ U -> 5,6-DIHYDROURIDINE-5'-MONOPHOSPHATE      
+  A.26 M2G ~ G -> N2-DIMETHYLGUANOSINE-5'-MONOPHOSPHATE    
+  A.32 OMC ~ C -> O2'-METHYLYCYTIDINE-5'-MONOPHOSPHATE     
+  A.34 OMG ~ G -> O2'-METHYLGUANOSINE-5'-MONOPHOSPHATE     
+  A.37 YYG ~ G ->                                          
+  A.39 PSU ~ U -> PSEUDOURIDINE-5'-MONOPHOSPHATE           
+  A.40 5MC ~ C -> 5-METHYLCYTIDINE-5'-MONOPHOSPHATE        
+  A.46 7MG ~ G ->                                          
+  A.49 5MC ~ C -> 5-METHYLCYTIDINE-5'-MONOPHOSPHATE        
+  A.54 5MU ~ U -> 5-METHYLURIDINE 5'-MONOPHOSPHATE         
+  A.55 PSU ~ U -> PSEUDOURIDINE-5'-MONOPHOSPHATE           
+  A.58 1MA ~ A ->                                          
+```
